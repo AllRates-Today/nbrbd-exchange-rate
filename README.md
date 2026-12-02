@@ -32,35 +32,35 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-01 by National Board of Revenue (Bangladesh Customs) — 26 rates. Updated 2026-11-25.</summary>
+<summary>Table as text: published 2026-12-01 by National Board of Revenue (Bangladesh Customs) — 26 rates. Updated 2026-12-02.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | BDT | monthly | 33.8099 |
-| AUD | BDT | monthly | 87.0605 |
-| CAD | BDT | monthly | 87.6657 |
-| CHF | BDT | monthly | 152.0247 |
-| CNY | BDT | monthly | 18.5247 |
-| DKK | BDT | monthly | 18.8036 |
-| EUR | BDT | monthly | 141.2594 |
-| GBP | BDT | monthly | 165.6111 |
-| HKD | BDT | monthly | 15.8266 |
-| IDR | BDT | monthly | 0.0071 |
-| INR | BDT | monthly | 1.3001 |
-| JPY | BDT | monthly | 0.7915 |
-| KWD | BDT | monthly | 403.516 |
-| LKR | BDT | monthly | 0.3775 |
-| MMK | BDT | monthly | 0.0596 |
-| MYR | BDT | monthly | 30.4222 |
-| NOK | BDT | monthly | 13.0359 |
-| NPR | BDT | monthly | 0.8113 |
-| PKR | BDT | monthly | 0.4506 |
-| QAR | BDT | monthly | 34.0924 |
-| SAR | BDT | monthly | 33.1359 |
-| SEK | BDT | monthly | 12.4427 |
-| SGD | BDT | monthly | 97.1036 |
-| THB | BDT | monthly | 3.7074 |
-| USD | BDT | monthly | 123.5533 |
+| AED | BDT | monthly | 33.9135 |
+| AUD | BDT | monthly | 87.04 |
+| CAD | BDT | monthly | 88.7805 |
+| CHF | BDT | monthly | 153.9352 |
+| CNY | BDT | monthly | 18.7232 |
+| DKK | BDT | monthly | 18.7013 |
+| EUR | BDT | monthly | 140.4892 |
+| GBP | BDT | monthly | 167.8351 |
+| HKD | BDT | monthly | 15.9146 |
+| IDR | BDT | monthly | 0.007 |
+| INR | BDT | monthly | 1.3271 |
+| JPY | BDT | monthly | 0.7944 |
+| KWD | BDT | monthly | 405.706 |
+| LKR | BDT | monthly | 0.3785 |
+| MMK | BDT | monthly | 0.06 |
+| MYR | BDT | monthly | 30.6874 |
+| NOK | BDT | monthly | 13.3177 |
+| NPR | BDT | monthly | 0.8243 |
+| PKR | BDT | monthly | 0.4544 |
+| QAR | BDT | monthly | 34.3157 |
+| SAR | BDT | monthly | 33.3682 |
+| SEK | BDT | monthly | 12.6243 |
+| SGD | BDT | monthly | 97.6491 |
+| THB | BDT | monthly | 3.7154 |
+| USD | BDT | monthly | 124.3316 |
 | VND | BDT | monthly | 0.0049 |
 
 </details>
